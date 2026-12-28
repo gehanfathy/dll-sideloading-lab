@@ -3,7 +3,7 @@
 
 typedef void (*LabFunctionType)(void);
 
-#define DEMO_RUNTIME_MS 60000   /* 60s instead of hard-coded 10 min */
+#define DEMO_RUNTIME_MS 60000   
 
 int main(void)
 {
