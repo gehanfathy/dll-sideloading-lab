@@ -1,0 +1,22 @@
+# Build outputs and binaries
+*.exe
+*.dll
+*.obj
+*.pdb
+*.lib
+*.out
+build/
+bin/
+
+# IDE and OS files
+.vs/
+.vscode/
+*.user
+.DS_Store
+Thumbs.db
+
+# Secrets and local configuration
+.env
+*.pem
+*.key
+credentials.json
