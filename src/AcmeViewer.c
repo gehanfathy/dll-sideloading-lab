@@ -1,9 +1,12 @@
+// AcmeViewer.c - lab app for DLL sideloading demo (isolated lab use only).
+// Loads acmehelper.dll by bare name: the sideloading weakness being shown.
+
 #include <windows.h>
 #include <stdio.h>
 
 typedef void (*LabFunctionType)(void);
 
-#define DEMO_RUNTIME_MS 60000   
+#define DEMO_RUNTIME_MS 60000
 
 int main(void)
 {
@@ -25,13 +28,16 @@ int main(void)
     if (LabFunction == NULL)
     {
         printf("Failed to find LabFunction export.\n");
-        FreeLibrary(hMod);
+        FreeLibrary(hMod);          // safe: nothing launched yet
         return 1;
     }
 
-    LabFunction();
+    LabFunction();                  // returns immediately; work runs on a background thread
+
     printf("AcmeViewer Lab App running (lab beacon active in background).\n");
     Sleep(DEMO_RUNTIME_MS);
-    return 0;
 
+    // no FreeLibrary here: ReconnectLoop still executes inside this DLL;
+    // process exit tears down its threads safely.
+    return 0;
 }
