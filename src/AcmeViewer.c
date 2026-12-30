@@ -31,9 +31,7 @@ int main(void)
 
     LabFunction();
     printf("AcmeViewer Lab App running (lab beacon active in background).\n");
-
     Sleep(DEMO_RUNTIME_MS);
-
-    FreeLibrary(hMod);      
     return 0;
+
 }
