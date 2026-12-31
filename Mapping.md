@@ -113,7 +113,7 @@ Reference: https://attack.mitre.org/techniques/T1547/001/
   ```
 - **Justification:** The persistence chain is *designed* around the sideloading primitive: the Run key launches the copied EXE, which will again load the co-located `acmehelper.dll` by bare name. ATT&CK's T1574.001 is associated with the Persistence tactic (malicious DLL placed to be loaded by a legitimate binary), so this stage qualifies as a second, confirmed instance of T1574.001. **Confirmed.**
 
-### 4.3 Tactic: Defense Evasion (TA0005)
+### 4.3 Tactic: Stealth (TA0005)
 
 | Technique | ID | Sub-technique | Implementing Function(s) |
 |---|---|---|---|
