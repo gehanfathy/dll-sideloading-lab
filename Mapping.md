@@ -1,13 +1,3 @@
-# MITRE ATTACK Mapping v20.2 — dll-sideloading-lab
-
-**Project:** gehanfathy/dll-sideloading-lab
-**Reference framework:** MITRE ATT&CK Enterprise v20.2 (https://attack.mitre.org/)
-**Analysis date:** 2026-12-31
-**Analysis scope:** Full repository — `src/AcmeViewer.c`, `src/acmehelper.c`, `lab/setup-guide.md`, `lab/cleanup-guide.md`, `docs/*`, README files.
-**Nature of project:** Educational/defensive lab demonstrating DLL sideloading, reverse shell, persistence, and file collection in an isolated Windows lab. This document maps the *implemented* code behavior to ATT&CK, treating the code as it would be observed in a threat scenario.
-
----
-
 ## 1. Project Overview
 
 The repository contains two C source files implementing a self-contained lab chain:
