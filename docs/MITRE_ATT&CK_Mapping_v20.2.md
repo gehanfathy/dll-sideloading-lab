@@ -326,4 +326,4 @@ Key verbatim evidence anchors (all in `src/`):
 - T1041 — https://attack.mitre.org/techniques/T1041/
 - ATT&CK matrix overview — https://attack.mitre.org/
 
-*End of document.*
+*gee.*
