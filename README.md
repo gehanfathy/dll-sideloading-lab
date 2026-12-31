@@ -5,6 +5,8 @@
 ## Overview
 
 This project documents a controlled laboratory exercise demonstrating why an application that calls `LoadLibraryA("acmehelper.dll")` by filename only can load a same-named DLL from an unintended directory. The goal is to improve defensive understanding of DLL search order, detection, and secure loading practices.
+## MITRE ATT&CK Mapping
+See [MITRE_ATT&CK_Mapping_v20.2.md](MITRE_ATT%26CK_Mapping_v20.2.md) for the full technique mapping.
 
 
 
