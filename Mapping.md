@@ -33,7 +33,7 @@ The codebase implements a complete, working attack chain. Confirmed mappings spa
 
 1. **Execution** — DLL sideloading via search-order hijacking (T1574.001) is the core mechanism; the payload further executes a Windows command shell (T1059.003).
 2. **Persistence** — HKCU Run key autostart (T1547.001) plus a self-repairing copy of the EXE+DLL into `%APPDATA%\AcmeHelper`; the sideloading primitive itself also qualifies as T1574.001 under Persistence.
-3. **Defense Evasion** — a hidden, windowless `cmd.exe` (T1564.003).
+3. **Stealth** — a hidden, windowless `cmd.exe` (T1564.003).
 4. **Command and Control** — raw TCP channel to a fixed host/port with reconnect logic (T1095).
 5. **Discovery** — enumeration of the Documents directory and its files (T1083).
 6. **Collection** — reading full file contents of every non-directory file in Documents (T1005).
